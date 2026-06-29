@@ -1,0 +1,6 @@
+{
+  "name": "Smart Egg Detection System",
+  "description": "AI-Powered Egg Age & Fertility Classifier utilizing camera and image upload, featuring local history and server-side smart AI analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
